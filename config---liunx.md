@@ -33,9 +33,9 @@ sudo /etc/init.d/apache2 stop
 
 3. add to not login ???
 //if not logged in
-function() { /*do nothing*/
-
-           window.location.href = "login.html?r=" + encodeURIComponent(window.location);
+function() { 
+/*do nothing*/
+window.location.href = "login.html?r=" + encodeURIComponent(window.location);
 
 });
 
