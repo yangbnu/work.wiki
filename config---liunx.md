@@ -31,13 +31,20 @@ sudo /etc/init.d/apache2 stop
 
 
 
-3. add to not login ???
-//if not logged in
-function() { 
-/*do nothing*/
-window.location.href = "login.html?r=" + encodeURIComponent(window.location);
+3. add to not login 
 
-});
+``//if not logged in``
+``function() { ``
+``/*do nothing*/``
+``window.location.href = "login.html?r=" + encodeURIComponent(window.location);``
+
+``});``
+
+
+4.  the update for no login
+``\modules\base\js\user-validation.js``
+``//failedCallBack();``
+``successCallback(data.privileges ? data.privileges: data.roles);``
 
 
 ### weblogic
