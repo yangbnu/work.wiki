@@ -29,8 +29,15 @@ sudo /etc/init.d/apache2 stop
 2. npm config set https-proxy http://cn-proxy.jp.oracle.com:80 
 
 
-3. add to not login
+
+
+3. add to not login ???
 http://oasp-dev-portal.us.oracle.com:7001/rest/user/is_login
+
+
+### weblogic
+
+1. http://localhost:8001/console/login/LoginForm.jsp
 
 
 ### 测试环境
