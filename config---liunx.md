@@ -32,7 +32,10 @@ sudo /etc/init.d/apache2 stop
 
 
 3. add to not login ???
-http://oasp-dev-portal.us.oracle.com:7001/rest/user/is_login
+//if not logged in
+function() { /*do nothing*/
+           window.location.href = "login.html?r=" + encodeURIComponent(window.location);
+           });
 
 
 ### weblogic
