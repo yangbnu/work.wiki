@@ -1,12 +1,12 @@
 报销：
-https://global-apex.oraclecorp.com/apex/f?p=333:1:222660807610622::NO:::
+* https://global-apex.oraclecorp.com/apex/f?p=333:1:222660807610622::NO:::
 
 邮箱：
-https://stbeehive.oracle.com/zimbra/
+* https://stbeehive.oracle.com/zimbra/
 
 测试：
-http://www.epochconverter.com/
-http://mcsp-int-2.in.oracle.com/www2/#
-http://oasp-qa.us.oracle.com/www2/index.html#/dashboard
+* http://www.epochconverter.com/
+* http://mcsp-int-2.in.oracle.com/www2/#
+* http://oasp-qa.us.oracle.com/www2/index.html#/dashboard
 
 
