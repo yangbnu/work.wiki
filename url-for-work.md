@@ -3,6 +3,7 @@
 
 邮箱：
 * https://stbeehive.oracle.com/zimbra/
+* https://myhelp.oracle.com/app/answers/answer_view/a_id/1003065#Thunderbird  (how to config)
 
 测试：
 * http://www.epochconverter.com/
