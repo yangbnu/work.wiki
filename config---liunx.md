@@ -52,14 +52,4 @@ sudo /etc/init.d/apache2 stop
 1. http://localhost:8001/console/login/LoginForm.jsp
 
 
-### 测试环境
 
-1.
-http://mcsp-int-2.in.oracle.com/www2/
-
-
-
-
-### useful    link
-
-1. https://versionone.us.oracle.com/VersionOne/Default.aspx?menu=PrimaryBacklogPage&feat-nav=m0
