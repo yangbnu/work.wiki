@@ -2,7 +2,8 @@
 
 JAVA_OPTIONS="${JAVA_OPTIONS} -Djava.security.egd=file:///dev/urandom"
 
-ref
+ 
+* ref
 
 http://www.oracle.com/webfolder/technetwork/tutorials/obe/fmw/wls/12c/01-01-004-ZipDistributionandCodeExample/zip_distribution_code_examples.html#section3
 
