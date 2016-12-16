@@ -4,25 +4,25 @@
 
 ## git
 
-* merge
+1. * merge
 
-> git checkout master 
-> git pull --ff-only
-> git checkout yourBranchName
-> git merge --no-ff master 
+* > git checkout master 
+* > git pull --ff-only
+* > git checkout yourBranchName
+* > git merge --no-ff master 
 
-* Update
-> git clone https://sth.git
-> git checkout master
-> git pull --ff-only 
+2. * Update
+* > git clone https://sth.git
+* > git checkout master
+* > git pull --ff-only 
 
-* Create
-> git checkout -b yourBranchName
-> git push--set-upstream origin yourBranchName
+3. * Create
+* > git checkout -b yourBranchName
+* > git push--set-upstream origin yourBranchName
 
-* del
-> git branch -d yourBranchName
-> git push origin –delete yourBranchName
+4. * del
+* > git branch -d yourBranchName
+* > git push origin –delete yourBranchName
 
 
 ## linux
