@@ -4,23 +4,23 @@
 
 ## git
 
-1. merge
+merge
 
 * > git checkout master 
 * > git pull --ff-only
 * > git checkout yourBranchName
 * > git merge --no-ff master 
 
-2. Update
+Update
 * > git clone https://sth.git
 * > git checkout master
 * > git pull --ff-only 
 
-3. Create
+Create
 * > git checkout -b yourBranchName
 * > git push--set-upstream origin yourBranchName
 
-4. del
+del
 * > git branch -d yourBranchName
 * > git push origin –delete yourBranchName
 
