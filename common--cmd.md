@@ -10,6 +10,7 @@ merge
 * > git pull --ff-only
 * > git checkout yourBranchName
 * > git merge --no-ff master 
+* > git push
 
 Update
 
