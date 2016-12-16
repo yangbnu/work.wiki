@@ -12,15 +12,18 @@ merge
 * > git merge --no-ff master 
 
 Update
+
 * > git clone https://sth.git
 * > git checkout master
 * > git pull --ff-only 
 
 Create
+
 * > git checkout -b yourBranchName
 * > git push--set-upstream origin yourBranchName
 
 del
+
 * > git branch -d yourBranchName
 * > git push origin –delete yourBranchName
 
