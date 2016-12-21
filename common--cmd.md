@@ -39,3 +39,6 @@ rename dir
 
 copy dir
 * cp -R source destination/
+
+del dir
+* rm -rf mydir
