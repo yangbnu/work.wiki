@@ -37,4 +37,5 @@ find string in files
 rename dir
 * mv /home/user/oldname /home/user/newname
 
-
+copy dir
+* cp -R source destination/
