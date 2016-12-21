@@ -34,3 +34,7 @@ del
 * find string in files
 grep -rinR 'ProxyPass'  *
 
+* rename dir
+mv /home/user/oldname /home/user/newname
+
+
