@@ -31,10 +31,10 @@ del
 
 ## linux
 
-1. find string in files
+find string in files
 * grep -rinR 'ProxyPass'  *
 
-1. rename dir
+rename dir
 * mv /home/user/oldname /home/user/newname
 
 
