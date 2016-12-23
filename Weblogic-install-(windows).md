@@ -38,6 +38,7 @@ set JAVA_HOME=C:\java
 D:\work\weblogic\wls12130\wlserver\server\bin\setWLSEnv.cmd
 
 java weblogic.WLST -i  D:\src\portal-workspace\unix\dev\config_jdbc_QA2.py
+
 (Note: should update the config_jdbc_QA2.py)
 
 * update config_jdbc_QA2.py
