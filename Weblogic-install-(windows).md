@@ -24,6 +24,7 @@ D:\work\weblogic\wls12130 >configure.cmd
 
 * create datasource
 (Note: should installed python)
+(Note: start weblogic server)
 
 set ACS_DOMAIN_PORT=7001
 
