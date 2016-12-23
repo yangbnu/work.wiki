@@ -22,6 +22,16 @@ echo %JAVA_HOME%
 D:\work\weblogic\wls12130 >configure.cmd
 
 
+* create datasource
+(Note: should installed python)
+
+set ACS_DOMAIN_PORT=7001
+set MW_HOME=D:\work\weblogic\wls12130
+set JAVA_HOME=C:\java
+D:\work\weblogic\wls12130\wlserver\server\bin\setWLSEnv.cmd
+java weblogic.WLST -i  D:\src\portal-workspace\unix\dev\config_jdbc_QA2.py
+
+
 ref
 
 http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/wls_12c_netbeans_install/wls_12c_netbeans_install.html
