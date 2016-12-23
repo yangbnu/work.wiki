@@ -38,6 +38,22 @@ set JAVA_HOME=C:\java
 D:\work\weblogic\wls12130\wlserver\server\bin\setWLSEnv.cmd
 
 java weblogic.WLST -i  D:\src\portal-workspace\unix\dev\config_jdbc_QA2.py
+(Note: should update the config_jdbc_QA2.py)
+
+* update config_jdbc_QA2.py
+Line 68 set('Targets',jarray.array([ObjectName('com.bea:Name=myserver,Type=Server')], ObjectName))
+
+**com.bea:Name** is domain target
+
+
+Line 89 cd('/JTA/mydomain')  
+
+**/JTA/mydomain** is domain name
+
+
+
+
+
 
 
 
