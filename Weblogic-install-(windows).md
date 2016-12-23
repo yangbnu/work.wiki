@@ -20,3 +20,8 @@ echo %JAVA_HOME%
 * execute configure.cmd in dir D:\work\weblogic\wls12130 
 
 D:\work\weblogic\wls12130 >configure.cmd
+
+
+ref
+
+http://www.oracle.com/webfolder/technetwork/tutorials/obe/java/wls_12c_netbeans_install/wls_12c_netbeans_install.html
