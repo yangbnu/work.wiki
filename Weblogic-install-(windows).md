@@ -18,4 +18,5 @@ echo %JAVA_HOME%
 (Note: The JAVA_HOME value cannot contain any spaces, and that is why PROGRA~1 is used as the PROGRAM FILES directory short name.)
 
 * execute configure.cmd in dir D:\work\weblogic\wls12130 
+
 D:\work\weblogic\wls12130 >configure.cmd
