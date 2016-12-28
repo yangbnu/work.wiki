@@ -21,7 +21,7 @@ Update
 Create
 
 * > git checkout -b yourBranchName
-* > git push--set-upstream origin yourBranchName
+* > git push  --set-upstream origin yourBranchName
 
 del
 
