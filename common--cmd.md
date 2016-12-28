@@ -25,7 +25,7 @@ Create
 
 del
 
-* > git branch -d yourBranchName
+* > git branch -D yourBranchName
 * > git push origin –delete yourBranchName
 
 
