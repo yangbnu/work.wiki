@@ -1,3 +1,7 @@
+* place
+
+workspace/portal_env/dev/run/wls/wls12130/user_projects/domains/newcms_domain
+
 * Set following java option with in startup script in setDomainEnv.sh file.
 
 JAVA_OPTIONS="${JAVA_OPTIONS} -Djava.security.egd=file:///dev/urandom"
