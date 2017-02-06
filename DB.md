@@ -1,10 +1,10 @@
-1.  Where do I check the timezone of oracle pl/sql developer
+* Where do I check the timezone of oracle pl/sql developer
 
 select systimestamp from dual;
 
 ***
 
-2.  oracle pl/sql developer date format
+* oracle pl/sql developer date format
 
 Go to Tools> Preferences > Database > NLS and set the Date Format as:
 
