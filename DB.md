@@ -17,3 +17,11 @@ YYYY-MM-DD HH24.MI.SSXFF TZR
 Language:English
 
 ***
+* check  sequence exists  in  DB
+
+SELECT *
+FROM user_sequences 
+WHERE sequence_name = 'the value of sequenceName';
+
+
+***
