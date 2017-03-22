@@ -51,6 +51,14 @@ cd /etc/maven/
 
 gksu gedit  settings.xml
 
+* edit weblogic.xml
+
+edit portalservices/common-service-war/src/main/webapp/WEB-INF/weblogic.xml
+
+remove some modules
+
+
+
 ## ref
 
 *  WLS
