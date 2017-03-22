@@ -26,7 +26,7 @@ wait (long time) until print sys info
 
 /src/dev/startWebLogic.sh
 
-test : 
+check: 
 http://127.0.0.1:8001/console/login/LoginForm.jsp
 
 * create DB connect
@@ -35,6 +35,9 @@ create db config file (*.py) and move the file(*.py) to src/dev
 
 edit the file src/dev/config_jdbc.sh and set the config file(*.py) name
 
+check:
+http://127.0.0.1:8001/console/login/LoginForm.jsp
+(Services -> Data Sources)
 
 ## ref
 
