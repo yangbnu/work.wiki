@@ -12,7 +12,7 @@ sudo apt-get install pidgin
 
 3. sublime-text
 
-sudo add-apt-repository ppa:webupd8team/sublime-text-3
+sudo  -E add-apt-repository ppa:webupd8team/sublime-text-3
 
 sudo apt-get update
 
