@@ -33,7 +33,7 @@ http://127.0.0.1:8001/console/login/LoginForm.jsp
 
 create db config file (*.py) and move the file(*.py) to src/dev
 
-edit file src/dev/config_jdbc.sh and update the config file(*.py) name
+edit the file src/dev/config_jdbc.sh and set the config file(*.py) name
 
 
 ## ref
