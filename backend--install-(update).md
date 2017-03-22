@@ -20,6 +20,12 @@ put files to  src/[env project]/files/download
 
 * run setWS.sh
 
+* start or stop weblogic
+
+/src/dev/startWebLogic.sh
+
+/src/dev/stopWebLogic.sh
+
 
 
 
@@ -28,7 +34,7 @@ put files to  src/[env project]/files/download
 
  WLS
 
-http://10.182.70.100:8001/console/login/LoginForm.jsp
+http://127.0.0.1:8001/console/login/LoginForm.jsp
 
 
 
