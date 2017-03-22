@@ -57,6 +57,14 @@ edit portalservices/common-service-war/src/main/webapp/WEB-INF/weblogic.xml
 
 remove some modules
 
+* build 
+
+cd src/portalservices
+
+mvn clean install -Dmaven.test.skip=true
+
+
+
 
 
 ## ref
