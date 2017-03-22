@@ -18,6 +18,10 @@ sudo apt-get install oracle-java8-installer
 
 put files to  src/[env project]/files/download
 
+* run setWS.sh
+
+
+
 
 
 ## ref
