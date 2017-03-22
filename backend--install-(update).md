@@ -39,6 +39,18 @@ check:
 http://127.0.0.1:8001/console/login/LoginForm.jsp
 (Services -> Data Sources)
 
+* install mvn
+
+sudo apt-get install maven
+
+mvn -version
+
+create proxy for mvn:
+
+cd /etc/maven/
+
+gksu gedit  settings.xml
+
 ## ref
 
 *  WLS
