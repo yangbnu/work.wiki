@@ -1,10 +1,21 @@
-* 1. install jdk
+## prepare
+
+* install jdk
 
 sudo apt-get install oracle-java7-installer
 
 sudo apt-get install oracle-java8-installer
 
-* 2. WLS
+## install
+
+git clone [env project]
+
+edit src/[env project]/unix/setWS.sh
+
+
+## ref
+
+ WLS
 
 http://10.182.70.100:8001/console/login/LoginForm.jsp
 
