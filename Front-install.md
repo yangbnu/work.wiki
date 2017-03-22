@@ -1,4 +1,10 @@
- 
+*  Edit gulpfile.js
+
+/portal/gulpfile.js
+
+repository: "file:///home/matrix/workspace/src/[ProjectName]/.git"
+
+* install node.js
 
  sudo apt install npm  
 
@@ -9,9 +15,12 @@
  sudo npm install gulp -g
 
 
+***
+
 main.js
 
 `//if not logged in`
+
 `function() {`
 `window.location.href = "login.html?r=" + encodeURIComponent(window.location);`
 `});`
