@@ -63,6 +63,8 @@ cd src/portalservices
 
 mvn clean install -Dmaven.test.skip=true
 
+and build other project as lib
+
 
 
 
