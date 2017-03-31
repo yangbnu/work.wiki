@@ -31,6 +31,9 @@ sudo apt-get install yum*
 
 /opt/oracle/mydesktopHolding/unlicensed/global
 
+stop McAfee:
+/etc/init.d/nails stop
+
 
 
 
