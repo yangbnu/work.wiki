@@ -22,7 +22,11 @@ sudo apt-get install sublime-text-installer
 
 sudo apt-get install gksu
 
-5.  McAfee VirusScan Enterprise for Linux 2.0.3 - English (U.S.)     
+5.yum
+
+sudo apt-get install yum*
+
+6.  McAfee VirusScan Enterprise for Linux 2.0.3 - English (U.S.)     
  Symantec Encryption Desktop for Linux 10.3.2 MP10 - English (U.S.) 
 
 /opt/oracle/mydesktopHolding/unlicensed/global
