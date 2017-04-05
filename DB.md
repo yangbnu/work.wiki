@@ -25,3 +25,10 @@ WHERE sequence_name = 'the value of sequenceName';
 
 
 ***
+
+Data Modeler
+
+File -> Data Modeler -> Import -> Data Dictionary to open the Data Dictionary Import wizard.
+
+
+
