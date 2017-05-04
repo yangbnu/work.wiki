@@ -40,6 +40,11 @@ stop McAfee:
 * sudo alien my_package.rpm
 * sudo dpkg -i my_package.deb
 
+8. sqldeveloper
+
+sudo chmod +x /opt/sqldeveloper/sqldeveloper.sh
+
+sudo /opt/sqldeveloper/sqldeveloper.sh
 
 
 
