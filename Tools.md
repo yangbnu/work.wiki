@@ -34,6 +34,14 @@ sudo apt-get install yum*
 stop McAfee:
 /etc/init.d/nails stop
 
+7. install  *.rpm
+
+* sudo apt-get install alien
+* sudo alien my_package.rpm
+* sudo dpkg -i my_package.deb
+
+
+
 
 
 
