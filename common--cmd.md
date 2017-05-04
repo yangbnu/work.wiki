@@ -42,3 +42,7 @@ copy dir
 
 del dir
 * rm -rf mydir
+
+del file
+* rm /path/to/fileName
+
