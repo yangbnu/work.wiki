@@ -47,4 +47,4 @@ del file
 * rm /path/to/fileName
 
 change permission
-sudo chmod +x  filename
+* sudo chmod +x  filename
