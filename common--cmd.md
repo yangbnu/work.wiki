@@ -2,6 +2,11 @@
 
 * mvn clean install -Dmaven.test.skip=true
 
+## sqldeveloper
+
+* sudo /opt/sqldeveloper/sqldeveloper.sh
+
+
 ## git
 
 merge
