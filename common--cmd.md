@@ -6,6 +6,8 @@
 
 * sudo /opt/sqldeveloper/sqldeveloper.sh
 
+## test tool
+chrome-extension://ehafadccdcdedbhcbddihehiodgcddpl/index.html
 
 ## git
 
