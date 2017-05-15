@@ -19,6 +19,10 @@ merge
 * > git merge --no-ff master 
 * > git push
 
+* > give up merge: 
+`git merge --abort`
+
+
 Update
 
 * > git clone https://sth.git
