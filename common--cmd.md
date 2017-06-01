@@ -39,6 +39,9 @@ del
 * > git branch -D yourBranchName
 * > git push origin --delete yourBranchName
 
+del files before commit
+* > git rm --cached <added_file_to_undo>
+
 
 ## linux
 
