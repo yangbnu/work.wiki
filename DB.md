@@ -26,9 +26,12 @@ WHERE sequence_name = 'the value of sequenceName';
 
 ***
 
-Data Modeler
+* Data Modeler
 
 File -> Data Modeler -> Import -> Data Dictionary to open the Data Dictionary Import wizard.
 
+***
 
+* check table def
 
+ SELECT DBMS_METADATA.GET_DDL('TABLE','RESOURCE_SCHEDULE') FROM DUAL;
