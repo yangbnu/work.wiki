@@ -2,6 +2,9 @@
 
 * mvn clean install -Dmaven.test.skip=true
 
+*  mvn clean install -Dmaven.test.skip=true  -f pom_all.xml
+
+
 ## sqldeveloper
 
 * sudo /opt/sqldeveloper/sqldeveloper.sh
