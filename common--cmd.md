@@ -4,9 +4,11 @@
 
 *  mvn clean install -Dmaven.test.skip=true  -f pom_all.xml
 
-/d/src/back/v16/portalservices/user_mgmt_rest_services/usermgmt_spring-boot/target
-$ java -jar usermgmt_spring-boot-1.0-SNAPSHOT.jar  --spring.config.location=application.properties
-
+## run
+---------------------------------------
+1. /d/src/back/v16/portalservices/user_mgmt_rest_services/usermgmt_spring-boot/target
+2. $ java -jar usermgmt_spring-boot-1.0-SNAPSHOT.jar  --spring.config.location=application.properties
+--------------------------------------------
 
 ## sqldeveloper
 
