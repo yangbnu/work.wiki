@@ -1,6 +1,10 @@
 
 
-* grant execute on 存储过程名字 to prm_user;
+* grant execute on 存储过程名字 to XXX_user;
+
+* grant select on XXX.表名 to XXX_user;
+
+*  CREATE OR REPLACE  SYNONYM XXX_user.表名 FOR XXX.表名;
 
 
 * Where do I check the timezone of oracle pl/sql developer
