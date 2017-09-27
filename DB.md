@@ -1,3 +1,8 @@
+
+
+* grant execute on 存储过程名字 to prm_user;
+
+
 * Where do I check the timezone of oracle pl/sql developer
 
 select systimestamp from dual;
