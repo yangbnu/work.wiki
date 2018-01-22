@@ -1,4 +1,10 @@
 
+ * check the define of view
+
+ select DBMS_METADATA.get_ddl('VIEW','视图名字') txt from dual;
+
+***
+
 
 * grant execute on 存储过程名字 to XXX_user;
 
