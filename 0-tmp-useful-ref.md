@@ -1,3 +1,9 @@
+procedure:
+
+https://www.programcreek.com/java-api-examples/?code=vladmihalcea/high-performance-java-persistence/high-performance-java-persistence-master/core/src/test/java/com/vladmihalcea/book/hpjp/hibernate/sp/MySQLStoredProcedureTest.java
+
+
+
 DAO
 
 1. search  key DAO
