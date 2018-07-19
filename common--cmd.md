@@ -4,6 +4,11 @@
 
 *  mvn clean install -Dmaven.test.skip=true  -f pom_all.xml
 
+*  check dependency 
+
+mvn dependency:tree | grep jpa
+
+
 ## run
 ---------------------------------------
 1. /d/src/back/v16Pro/portalservices/user_mgmt_rest_services/usermgmt_spring-boot/target
