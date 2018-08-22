@@ -13,6 +13,10 @@ mvn dependency:tree | grep jpa
 ---------------------------------------
 1. /d/src/back/v16Pro/portalservices/user_mgmt_rest_services/usermgmt_spring-boot/target
 2. $ java -jar usermgmt_spring-boot-1.0-SNAPSHOT.jar  --spring.config.location=application.properties
+
+or 
+1.mvn spring-boot:run
+
 --------------------------------------------
 
 ## sqldeveloper
