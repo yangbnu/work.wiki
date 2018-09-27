@@ -62,6 +62,10 @@ del files before commit
 
 ## linux
 
+find file
+* find /  -name "abc.java"
+
+
 find string in files
 * grep -rinR 'ProxyPass'  *
 
