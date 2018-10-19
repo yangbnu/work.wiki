@@ -1,3 +1,7 @@
+* run HSQL for unit-test
+
+D:\src\DB\hsqldb\hsqldb-2.4.1\hsqldb\bin
+
 
  * check the define of view
 
