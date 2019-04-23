@@ -63,6 +63,11 @@ del
 del files before commit
 * > git rm --cached <added_file_to_undo>
 
+reset
+
+* > git reset HEAD .
+
+
 
 ## linux
 
