@@ -14,11 +14,11 @@
 
 **sudo vim httpd.conf**
 
-5. remove:
+5. change to : 
 
-#Include /private/etc/apache2/extra/httpd-userdir.conf
+Include /private/etc/apache2/extra/httpd-userdir.conf
 
-#LoadModule userdir_module libexec/apache2/mod_userdir.so
+LoadModule userdir_module libexec/apache2/mod_userdir.so
 
 
 
