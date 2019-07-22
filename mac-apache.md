@@ -30,7 +30,20 @@ Include /private/etc/apache2/extra/httpd-userdir.conf
 
 **LoadModule lbmethod_byrequests_module modules/mod_lbmethod_byrequests.so**
 
-6. restart apache
+6.check apache version:
+**/usr/sbin/httpd -v**
+
+7. For OSX 10.10 Apache 2.4
+Then add the content below swapping in your username:
+
+<Directory "/Users/username/Sites/">
+AllowOverride All
+Options Indexes MultiViews FollowSymLinks
+Require all granted
+</Directory>
+
+
+8. restart apache
 
 **sudo apachectl restart**
 
