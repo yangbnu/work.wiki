@@ -18,7 +18,17 @@
 
 Include /private/etc/apache2/extra/httpd-userdir.conf
 
-LoadModule userdir_module libexec/apache2/mod_userdir.so
+**LoadModule userdir_module libexec/apache2/mod_userdir.so**
+
+**LoadModule proxy_module modules/mod_proxy.so**
+
+**LoadModule proxy_balancer_module modules/mod_proxy_balancer.so**
+
+**LoadModule proxy_connect_module modules/mod_proxy_connect.so**
+
+**LoadModule proxy_http_module modules/mod_proxy_http.so**
+ 
+
 
 
 
