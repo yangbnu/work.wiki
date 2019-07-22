@@ -27,6 +27,11 @@ Include /private/etc/apache2/extra/httpd-userdir.conf
 **LoadModule proxy_connect_module modules/mod_proxy_connect.so**
 
 **LoadModule proxy_http_module modules/mod_proxy_http.so**
+
+**LoadModule lbmethod_byrequests_module modules/mod_lbmethod_byrequests.so**
+
+
+
  
 
 
