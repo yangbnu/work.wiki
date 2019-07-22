@@ -30,6 +30,10 @@ Include /private/etc/apache2/extra/httpd-userdir.conf
 
 **LoadModule lbmethod_byrequests_module modules/mod_lbmethod_byrequests.so**
 
+6. restart apache
+
+**sudo apachectl restart**
+
 
 
  
