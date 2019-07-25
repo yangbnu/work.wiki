@@ -1,0 +1,1 @@
+all_proxy=http://cn-proxy.jp.oracle.com:80 brew install maven
