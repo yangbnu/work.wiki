@@ -14,6 +14,8 @@
 
 **sudo vim httpd.conf**
 
+**open -a TextEdit httpd.conf  **
+
 5. change to : 
 
 Include /private/etc/apache2/extra/httpd-userdir.conf
