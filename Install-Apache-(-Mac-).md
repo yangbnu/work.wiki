@@ -14,7 +14,7 @@
 
 **sudo vim httpd.conf**
 
-**open -a TextEdit httpd.conf **
+open -a TextEdit httpd.conf 
 
 5. change to : 
 
