@@ -1,3 +1,9 @@
+* front-end
+
+`cp -R frontend/projectresourcemgmtweb_workspace/dist www/dist`
+
+
+
 * Open File in an editor
 
 $ open -a TextEdit filename
