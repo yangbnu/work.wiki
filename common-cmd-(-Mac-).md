@@ -1,8 +1,9 @@
 * front-end
 
 
+rsync -r source/ destination
 
-`cp -a ~/work/frontend/projectresourcemgmtweb_workspace/dist  ~/work/www/dist`
+`rsync -r source/ destination ~/work/frontend/projectresourcemgmtweb_workspace/dist/  ~/work/www/dist`
 
 
 
