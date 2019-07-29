@@ -1,8 +1,8 @@
 * front-end
 
-`cd work`
 
-`cp -R frontend/projectresourcemgmtweb_workspace/dist www/dist`
+
+`cp -a ~/work/frontend/projectresourcemgmtweb_workspace/dist  ~/work/www/dist`
 
 
 
