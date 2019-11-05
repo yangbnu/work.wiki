@@ -28,3 +28,7 @@ Apt loads all configuration files under /etc/apt/apt.conf.d. We can create a con
     Save your changes and exit the text editor.
 
 Your proxy settings will be applied the next time you run Apt.
+
+3. install yum
+sudo apt-get update
+sudo apt-get install yum
