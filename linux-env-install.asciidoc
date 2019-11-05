@@ -1,4 +1,9 @@
-1. apt-get proxy create
+1. edit config tools
+
+$ sudo gedit /path/to/filename
+
+
+2. apt-get proxy create
 
 Creating  an Apt Proxy Conf File
 
