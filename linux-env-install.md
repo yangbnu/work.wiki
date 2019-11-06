@@ -47,4 +47,25 @@ sudo ln -s /<INSTALL_DIR>/sublime_text_3/sublime_text /usr/bin/sublime3
 4.
 Add Sublime Text 3 to launcher. Edit /usr/share/applications/sublime3.desktop.
 
+## 5. INSTALL JAVA
+
+* Download the latest JAVA 8 SE development kit from here: https://www.oracle.com/technetwork/java/javase/downloads/java-archive-javase8-2177648.html
+
+* Open your terminal.
+ $sudo mkdir /opt/jdk
+
+* Untar Java in your new folder 
+$sudo tar -zxf  ./jdk-8u202-linux-x64.tar.gz    -C /opt/jdk
+
+* Set oracle JDK as the default JVM by running those two instructions (or something around that depending on your configuration):
+
+$sudo update-alternatives --install /usr/bin/java java /opt/jdk/jdk1.8.0_202/bin/java 100
+
+$sudo update-alternatives --install /usr/bin/javac javac /opt/jdk/jdk1.8.0_202/bin/javac 100
+
+
+
+
+
+
 
