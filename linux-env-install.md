@@ -66,6 +66,10 @@ $sudo update-alternatives --install /usr/bin/java java /opt/jdk/jdk1.8.0_202/bin
 
 $sudo update-alternatives --install /usr/bin/javac javac /opt/jdk/jdk1.8.0_202/bin/javac 100
 
+* check   
+
+$java -version 
+
 
 
 
