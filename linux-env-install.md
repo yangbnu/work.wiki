@@ -35,8 +35,16 @@ sudo apt-get install yum
 
 ## 4. install sublime-text
 
-sudo apt-get update
+1.
+wget https://download.sublimetext.com/sublime_text_3_build_3176_x64.tar.bz2
 
-sudo apt-get install sublime-text
+2.
+tar vxjf sublime_text_3_build_3176_x64.tar.bz2
+  
+3.
+sudo ln -s /<INSTALL_DIR>/sublime_text_3/sublime_text /usr/bin/sublime3
+
+4.
+Add Sublime Text 3 to launcher. Edit /usr/share/applications/sublime3.desktop.
 
 
