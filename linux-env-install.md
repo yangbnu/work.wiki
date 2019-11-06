@@ -1,9 +1,9 @@
-1. edit config tools
+## 1. edit config tools
 
 $ sudo gedit /path/to/filename
 
 
-2. apt-get proxy create
+## 2. apt-get proxy create
 
 Creating  an Apt Proxy Conf File
 
@@ -29,6 +29,14 @@ Apt loads all configuration files under /etc/apt/apt.conf.d. We can create a con
 
 Your proxy settings will be applied the next time you run Apt.
 
-3. install yum
+## 3. install yum
 sudo apt-get update
 sudo apt-get install yum
+
+## 4. install sublime-text
+
+sudo apt-get update
+
+sudo apt-get install sublime-text
+
+
