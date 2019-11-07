@@ -28,12 +28,18 @@ repository: "file:///home/matrix/workspace/src/[ProjectName]/.git"
 
  sudo npm install gulp -g
  
- npm install 
+ 
 
-* build
+*  remove npm proxy
 
- gulp all
+npm config rm proxy
 
+npm config rm https-proxy
+
+
+* run script
+
+sudo ./setup_workspace.sh
 
 ***
 
