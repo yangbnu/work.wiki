@@ -1,15 +1,24 @@
+* install npm
 
 sudo apt-get autoclean
 sudo apt-get update
 sudo apt-get dist-upgrade
 sudo apt-get install npm
 
+* install nodejs
+
 sudo apt-get install nodejs
+
+* install gulp
 
 npm install -g gulp
 
+* remove proxy
+
 npm config rm proxy
 npm config rm https-proxy
+
+* add file .npmrc to XXX_workspace/
 
 sudo gedit .npmrc
 
