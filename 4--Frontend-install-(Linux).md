@@ -23,7 +23,7 @@ npm config rm https-proxy
 sudo gedit .npmrc
 
 file .npmrc content:
-registry=https://seng-virtual-npm.dockerhub-den.oraclecorp.com/api/npm/seng-virtual-npm/
+> registry=https://seng-virtual-npm.dockerhub-den.oraclecorp.com/api/npm/seng-virtual-npm/
 
 
 
