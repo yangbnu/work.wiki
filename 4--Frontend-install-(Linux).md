@@ -1,3 +1,29 @@
+
+sudo apt-get autoclean
+sudo apt-get update
+sudo apt-get dist-upgrade
+sudo apt-get install npm
+
+sudo apt-get install nodejs
+
+npm install -g gulp
+
+npm config rm proxy
+npm config rm https-proxy
+
+sudo gedit .npmrc
+
+file .npmrc content:
+registry=https://seng-virtual-npm.dockerhub-den.oraclecorp.com/api/npm/seng-virtual-npm/
+
+
+
+
+
+***
+
+
+
 # fix issue
 
 * Couldn't find preset "env" relative to directory
