@@ -40,7 +40,9 @@ proxy = http://username:password@proxy-host:port
 > $ sudo ./setup_workspace.sh 
 
 
-***  useful command
+***
+
+** useful command**
 
 > $  npm config set registry https://registry.npmjs.org/
 
