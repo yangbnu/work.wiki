@@ -40,6 +40,18 @@ proxy = http://username:password@proxy-host:port
 > $ sudo ./setup_workspace.sh 
 
 
+***  useful command
+
+> $  npm config set registry https://registry.npmjs.org/
+
+> $  npm install -g gulp
+
+> $  npm config list
+
+
+
+
+
 
 
 
