@@ -49,6 +49,9 @@ proxy = http://username:password@proxy-host:port
 
 > $  npm config list
 
+> $  npm config rm proxy
+
+> $  npm config rm https-proxy
 
 
 
