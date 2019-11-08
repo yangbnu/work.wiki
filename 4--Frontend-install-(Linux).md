@@ -53,6 +53,8 @@ proxy = http://username:password@proxy-host:port
 
 > $  npm config rm https-proxy
 
+> $  npm config set strict-ssl false
+
 
 
 
