@@ -1,29 +1,46 @@
 * install npm
 
-sudo apt-get autoclean
-sudo apt-get update
-sudo apt-get dist-upgrade
-sudo apt-get install npm
+> $  sudo apt-get autoclean
 
-* install nodejs
+> $  sudo apt-get update 
 
-sudo apt-get install nodejs
+> $  sudo apt-get install npm
 
-* install gulp
+> $  npm -v
 
-npm install -g gulp
+* install node (need set curl proxy)
+
+Perhaps the easiest way to get curl to use a proxy is to add the details into ~/.curlrc file. The syntax is as follows:
+
+> $  gedit ~/.curlrc 
+
+the syntax is:
+
+proxy = http://username:password@proxy-host:port
+
+ 
+> $  curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.1/install.sh | bash
+
+> $  nvm install v12.13.0
 
 * remove proxy
 
-npm config rm proxy
-npm config rm https-proxy
+> $ npm config rm proxy
 
-* add file .npmrc to XXX_workspace/
+> $ npm config rm https-proxy
 
-sudo gedit .npmrc
+* add set  registry
 
-file .npmrc content:
-> registry=https://seng-virtual-npm.dockerhub-den.oraclecorp.com/api/npm/seng-virtual-npm/
+> $ npm config set registry https://seng-virtual-npm.dockerhub-den.oraclecorp.com/api/npm/seng-virtual-npm/ 
+
+> $ npm config get registry  
+
+* run script
+
+> $ sudo ./setup_workspace.sh 
+
+
+
 
 
 
