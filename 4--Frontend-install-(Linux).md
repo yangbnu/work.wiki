@@ -1,4 +1,15 @@
 
+## apache install
+
+* sudo apt update
+
+* sudo apt install apache2
+
+
+
+
+***
+
 * npm install -g gulp
 
 * sudo chown -R 1000:1000 "/home/yz/.npm"
