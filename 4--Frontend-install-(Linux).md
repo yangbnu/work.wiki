@@ -10,7 +10,17 @@
 
 * sudo apt install apache2
 
+## apache config
 
+* cd /etc/apache2
+
+* sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/000-default.conf.bak
+
+* gksu gedit /etc/apache2/sites-available/000-default.conf
+
+* sudo a2enmod proxy
+
+* sudo /etc/init.d/apache2 restart
 
 
 ***
