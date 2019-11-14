@@ -3,6 +3,11 @@
 
 * sudo apt update
 
+* sudo gedit /etc/apt/sources.list 
+
+--change cn to jp
+
+
 * sudo apt install apache2
 
 
