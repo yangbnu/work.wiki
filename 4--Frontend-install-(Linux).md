@@ -86,7 +86,7 @@ proxy = http://username:password@proxy-host:port
 
 > $ npm config set registry https://seng-virtual-npm.dockerhub-den.oraclecorp.com/api/npm/seng-virtual-npm/ 
 
-> $ npm config get registry  
+> $ npm config set registry https://registry.npmjs.com/
 
 * run script
 
