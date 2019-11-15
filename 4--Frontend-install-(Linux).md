@@ -31,6 +31,8 @@
 
 ***
 
+
+
 * npm install -g gulp
 
 * sudo chown -R 1000:1000 "/home/yz/.npm"
@@ -38,6 +40,8 @@
 * nvm install 10.15.3
 
 * nvm use 10.15.3
+
+* nvm alias default 10.15.3
 
 * gulp all
 
