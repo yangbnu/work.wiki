@@ -97,8 +97,10 @@ change permission
 To copy a directory from a local to remote system, use the -r option:
 * scp -r /local/directory remote_username@10.10.0.2:/remote/directory
 
+
 To copy a directory from a remote system to local, use the -r option:
-scp -r user@ssh.example.com:/path/to/remote/source /path/to/local/destination
+* scp -r user@ssh.example.com:/path/to/remote/source /path/to/local/destination
+
 
 
 To copy a file from a local to a remote system run the following command:
