@@ -25,6 +25,8 @@ restart linux:
 
 ## sqldeveloper
 
+* sudo alien sqldeveloper-19.2.1.247.2212.noarch.rpm
+
 * sudo /opt/sqldeveloper/sqldeveloper.sh
 
 ## test tool
