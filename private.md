@@ -32,6 +32,9 @@ ooo - **2019-10-06**
 
 ooo - **2019-11-05**
 
+ooo - **2019-12-04**
+ 
+
 > 2018-0731 - 2000 rmb parent in law
 
 > 2018-0831 - 2000 rmb parent in law
@@ -43,3 +46,5 @@ ooo - **2019-11-05**
 > 2018-10.02- 10.13 parent in law go to HuiBei Qianjiang
 
 > 2019-03.18- 04.06 parent in law go to HuiBei Qianjiang
+
+> 2019-11.18  parent in law go to HuiBei Wuhan
