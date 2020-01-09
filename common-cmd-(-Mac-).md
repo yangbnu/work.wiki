@@ -1,3 +1,10 @@
+* front-end compile
+
+> sudo gulp all
+
+> sudo gulp build
+
+
 * front-end
 
 
