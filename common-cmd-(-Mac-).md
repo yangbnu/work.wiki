@@ -1,3 +1,9 @@
+
+* ll
+
+> ls -l
+
+
 * front-end compile
 
 > sudo gulp all
