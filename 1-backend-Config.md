@@ -1,3 +1,12 @@
+
+new change :
+
+1.   copy the prm_keystore_lab.jks to /app/keystore/prm_keystore_1.jks
+
+
+***
+
+
 1. change  Privileges config files
 
 Privileges_Local.properties
