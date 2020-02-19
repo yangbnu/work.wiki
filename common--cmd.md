@@ -108,6 +108,10 @@ To copy a directory from a remote system to local, use the -r option:
 To copy a file from a local to a remote system run the following command:
 * scp file.txt remote_username@10.10.0.2:/remote/directory
 
+## chmod 777 to a folder
+
+* chmod -R 777 ./
+
 ## apache
 * sudo service apache2 restart
 * sudo service apache2 stop
