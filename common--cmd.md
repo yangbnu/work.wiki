@@ -34,6 +34,10 @@ chrome-extension://ehafadccdcdedbhcbddihehiodgcddpl/index.html
 
 ## git
 
+check out other branch file
+
+* > git checkout master -- myplugin.js
+
 merge
 
 * > git checkout master 
