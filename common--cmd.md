@@ -1,3 +1,8 @@
+
+start redis
+
+* redis-server
+
 ## mvn
 
 * mvn clean install -Dmaven.test.skip=true
