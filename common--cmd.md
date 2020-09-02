@@ -104,6 +104,10 @@ del file
 change permission
 * sudo chmod +x  filename
 
+create link 
+* mac:
+ln -s /path/to/original /path/to/link
+
 
 To copy a directory from a local to remote system, use the -r option:
 * scp -r /local/directory remote_username@10.10.0.2:/remote/directory
