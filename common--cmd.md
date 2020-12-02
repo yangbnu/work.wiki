@@ -81,7 +81,7 @@ reset
 
 Delete Files
 
-$ git rm <file>
+$ git rm filename
 
 $ git commit -m "Deleted the file from the git repository"
 
